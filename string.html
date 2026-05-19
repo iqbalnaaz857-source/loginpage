@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>String Practice - I am From Ziphyr</title>
+</head>
+<body>
+
+<h2>Open Console</h2>
+
+<script>
+
+/* =========================
+   ORIGINAL STRING
+========================= */
+
+let str = "I am From Zephyr";
+console.log("Original String:", str);
+// Output: I am From Ziphyr
+
+/* =========================
+   LENGTH
+========================= */
+
+console.log("Length:", str.length);
+// Counts all characters including spaces
+// I(1) space(2) a(3) m(4) space(5) F(6) r(7) o(8) m(9) space(10)
+// Z(11) i(12) p(13) h(14) y(15) r(16)
+// Output: 16
+
+/* =========================
+   CHARACTER ACCESS
+========================= */
+
+console.log("charAt(0):", str.charAt(0));
+// Index 0 = I
+
+console.log("charAt(5):", str.charAt(5));
+// Index 5 = F
+
+console.log("Last character:", str[str.length - 1]);
+// Last index = r
+
+/* =========================
+   UPPER / LOWER CASE
+========================= */
+
+console.log("Uppercase:", str.toUpperCase());
+// Output: I AM FROM ZIPHYR
+
+console.log("Lowercase:", str.toLowerCase());
+// Output: i am from ziphyr
+
+/* =========================
+   INCLUDES
+========================= */
+
+console.log("Includes 'From':", str.includes("From"));
+// From exists → true
+
+console.log("Includes 'City':", str.includes("City"));
+// City not present → false
+
+/* =========================
+   STARTS / ENDS WITH
+========================= */
+
+console.log("Starts with 'I am':", str.startsWith("I am"));
+// True because string begins with I am
+
+console.log("Ends with 'Zephyr':", str.endsWith("Zephyr"));
+// True because string ends with Ziphyr
+
+/* =========================
+   SLICE / SUBSTRING
+========================= */
+
+console.log("slice(0,4):", str.slice(0,4));
+// Index 0 to 3 → "I am"
+
+console.log("substring(5,9):", str.substring(5,9));
+// Index 5 to 8 → "From"
+
+/* =========================
+   REPLACE
+========================= */
+
+console.log("Replace Ziphyr:", str.replace("Zephyr", "Bangalore"));
+// Output: I am From Bangalore
+
+/* =========================
+   SPLIT
+========================= */
+
+console.log("Split by space:", str.split(" "));
+// Output: ["I","am","From","Ziphyr"]
+
+/* =========================
+   CONCAT
+========================= */
+
+let extra = " City";
+console.log("Concat:", str.concat(extra));
+// Output: I am From Ziphyr City
+
+/* =========================
+   TRIM
+========================= */
+
+let spaced = "   I am From Ziphyr   ";
+console.log("Trim:", spaced.trim());
+// Removes spaces from start and end
+
+/* =========================
+   REPEAT
+========================= */
+
+console.log("Repeat:", "Ziphyr ".repeat(3));
+// Output: Ziphyr Ziphyr Ziphyr 
+
+/* =========================
+   INDEX OF
+========================= */
+
+console.log("Index of 'From':", str.indexOf("From"));
+// F starts at index 5
+
+console.log("Last index of 'm':", str.lastIndexOf("m"));
+// Last m appears in "From"
+
+/* =========================
+   SEARCH
+========================= */
+
+console.log("Search 'Zephyr':", str.search("Zephyr"));
+// Returns starting index of word Zephyr
+
+console.log("END OF STRING PRACTICE");
+
+</script>
+
+</body>
+</html>

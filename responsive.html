@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- This makes the website responsive on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Responsive Example</title>
+
+  <style>
+
+    /* Reset default browser spacing */
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Body background color */
+    body{
+      background:#a60b0b;
+    }
+
+    /* Header styling */
+    header{
+      background:#6c4381;
+      color:rgb(133, 193, 14);
+      text-align:center;
+      padding:20px;
+      font-size:24px;
+    }
+
+    /* Container using Flexbox */
+    .container{
+      display:flex;              /* Enables flex layout */
+      gap:20px;                  /* Space between cards */
+      padding:20px;
+      flex-wrap:wrap;            /* Allows items to move to next row */
+      justify-content:center;    /* Centers the cards */
+    }
+
+    /* Card styling */
+    .card{
+      background:rgb(214, 188, 40);
+      width:30%;                 /* Default width for desktop */
+      padding:20px;
+      text-align:center;
+      border-radius:8px;
+      box-shadow:0 0 10px rgba(12, 193, 225, 0.1);
+    }
+
+    .card h2{
+      margin-bottom:10px;
+    }
+
+    /* ========================= */
+    /* Tablet View (max-width: 900px) */
+    /* Changes layout for medium screens */
+    /* ========================= */
+    @media(max-width:900px){
+      .card{
+        width:45%;               /* Two cards per row */
+      }
+    }
+
+    /* ========================= */
+    /* Mobile View (max-width: 600px) */
+    /* Changes layout for small screens */
+    /* ========================= */
+    @media(max-width:600px){
+      .card{
+        width:100%;              /* One card per row */
+      }
+
+      header{
+        font-size:20px;          /* Smaller header text */
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    Responsive Website
+  </header>
+
+  <!-- Main container -->
+  <div class="container">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <h2>Card 1</h2>
+      <p>This is a responsive box.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <h2>Card 2</h2>
+      <p>This is a responsive box.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <h2>Card 3</h2>
+      <p>This is a responsive box.</p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <h2>Card 4</h2>
+      <p>This is a responsive box.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+        form {
+            background: white;
+            width: 350px;
+            padding: 20px;
+            margin: 50px auto;
+            border-radius: 8px;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+        input[type="submit"] {
+            background: green;
+            color: white;
+            border: 1px solid darkgreen;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<form onsubmit="return validateForm()">
+
+<h2>Registration Form</h2>
+
+Name:
+<input type="text" id="name">
+
+Email:
+<input type="text" id="email">
+
+Password:
+<input type="password" id="password">
+
+Confirm Password:
+<input type="password" id="cpassword">
+
+Mobile Number:
+<input type="number" id="mobile">
+
+Age:
+<input type="number" id="age">
+
+<input type="submit" value="Register">
+
+</form>
+
+<script>
+function validateForm() {
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let password = document.getElementById("password").value;
+let cpassword = document.getElementById("cpassword").value;
+let mobile = document.getElementById("mobile").value;
+let age = document.getElementById("age").value;
+
+// Name Validation
+if (name == "") {
+alert("Name is required");
+return false;
+}
+
+// Email Validation
+let emailpattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+if (!emailpattern.test(email)){
+alert("Invalid Email");
+return false;
+}
+
+// Password length
+if (password.length < 6) {
+alert("Password must be at least 6 characters");
+return false;
+}
+
+// Confirm password
+if (password != cpassword) {
+alert("Passwords do not match");
+return false;
+}
+
+// Mobile Validation
+if (mobile.length != 10 || isNaN(mobile)) {
+alert("Enter valid 10-digit mobile number");
+return false;
+}
+
+// Age Validation
+if (isNaN(age) || age < 18) {
+alert("Age must be 18 or above");
+return false;
+}
+
+alert("Form Submitted Successfully!");
+return true;
+}
+</script>
+
+</body>
+</html>

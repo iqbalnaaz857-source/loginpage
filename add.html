@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Addition</title>
+    <script>
+        function add()
+        {
+            var a,b,sum;
+            a = parseInt(document.getElementById("numOne").value);
+            b = parseInt(document.getElementById("numTwo").value);
+            sum = a + b;
+            document.getElementById("reSum").value = sum;
+        }
+        function sub()
+        {
+            var a,b,sub;
+            a = parseInt(document.getElementById("subOne").value);
+            b = parseInt(document.getElementById("subTwo").value);
+            sub = a - b;
+            document.getElementById("reSub").value = sub;
+        }
+    </script>
+</head>
+
+
+<body>
+
+    <div>
+        <h1>This section is to add two numbers</h1>
+
+        <p>Enter First Number :
+            <input type="text" id="numOne"></p>
+
+
+        <p>Enter Second Number :
+            <input type="text" id="numTwo"></p>
+
+
+        <button onclick="add()">Add</button>
+
+
+        <p>Result of Sum:
+             <input type="text" id="reSum"></p>
+            
+            </div>
+
+
+        <div>
+
+            <h1>This section is to Substract two numbers</h1>
+
+
+            <p>Enter First Number :
+            <input type="text" id="subOne"></p>
+
+
+            <p>Enter Second Number :
+            <input type="text" id="subTwo"></p>
+
+
+            <button onclick="sub()">Sub</button>
+
+
+            <p>Result of Differnce:
+            <input type="text" id="reSub"></p>
+                
+         </div>
+    
+</body>
+</html>

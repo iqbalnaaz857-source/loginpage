@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<!-- This tells the browser that this is an HTML5 document -->
+
+<html lang="en">
+<!-- Root element of HTML. lang="en" means English language -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Supports all characters including symbols -->
+
+    <title>Cristiano Ronaldo</title>
+    <!-- Title shown on browser tab -->
+
+    <style>
+        /* ===== BODY STYLING ===== */
+        body {
+            margin: 0; /* Removes default margin */
+            font-family: Arial, Helvetica, sans-serif; /* Sets font style */
+            background: #f4f6f9; /* Light background color */
+            color: #333; /* Text color */
+            line-height: 1.6; /* Space between lines */
+        }
+
+        /* ===== HEADER SECTION ===== */
+        header {
+            background: linear-gradient(to right, #000000, #434343);
+            /* Black gradient background */
+
+            color: white; /* White text */
+            padding: 20px; /* Space inside header */
+            text-align: center; /* Center align text */
+        }
+
+        header h1 {
+            margin: 0; /* Remove extra margin */
+            font-size: 32px; /* Bigger heading */
+        }
+
+        header h2 {
+            margin: 5px 0 15px;
+            font-weight: normal; /* Normal thickness */
+        }
+
+        /* ===== NAVIGATION MENU ===== */
+        nav ul {
+            list-style: none; /* Remove bullet points */
+            padding: 0;
+            margin: 0;
+            display: flex; /* Make items in one row */
+            justify-content: center; /* Center items */
+            gap: 20px; /* Space between items */
+        }
+
+        nav ul li a {
+            text-decoration: none; /* Remove underline */
+            color: white;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 5px; /* Rounded corners */
+        }
+
+        /* Hover effect when mouse is over link */
+        nav ul li a:hover {
+            background: #ffffff;
+            color: #000;
+        }
+
+        /* ===== MAIN CONTENT AREA ===== */
+        main {
+            max-width: 1000px; /* Maximum width */
+            margin: 20px auto; /* Center horizontally */
+            padding: 10px;
+        }
+
+        /* ===== EACH SECTION BOX ===== */
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px; /* Rounded edges */
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            /* Light shadow effect */
+        }
+
+        section h3 {
+            border-bottom: 3px solid #000; /* Bottom border line */
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        /* ===== IMAGE SECTION ===== */
+        figure {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        figure img {
+            border-radius: 10px; /* Rounded image corners */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        figcaption {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* ===== STATS GRID SECTION ===== */
+        .stats {
+            display: grid; /* Use grid layout */
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            /* Responsive columns */
+
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: #000;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER START ===== -->
+<header>
+    <h1>Favorite Footballer</h1>
+    <h2>Cristiano Ronaldo</h2>
+
+    <!-- Navigation menu -->
+    <nav>
+        <ul>
+            <!-- These links move to sections using id -->
+            <li><a href="#about">About</a></li>
+            <li><a href="#records">Records</a></li>
+            <li><a href="#awards">Awards</a></li>
+        </ul>
+    </nav>
+</header>
+<!-- ===== HEADER END ===== -->
+
+<main>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section>
+        <h3 id="about">About</h3>
+        <!-- id is used for navigation link -->
+
+        <p >
+            Cristiano Ronaldo (born 5 February 1985) is a Portuguese professional footballer
+            who plays as a forward and captains the Portugal national team.
+        </p>
+
+        <!-- Image with caption -->
+        <figure>
+            <!-- When image is clicked, full image opens -->
+            <a href="45.jpg">
+                <img src="45.jpg" width="250" height="200" alt="Cristiano Ronaldo Footballer">
+            </a>
+            <figcaption>Cristiano Ronaldo</figcaption>
+        </figure>
+
+        <p>
+            Ronaldo is known for his athleticism, goal-scoring ability, and leadership.
+        </p>
+    </section>
+
+    <!-- ===== RECORDS SECTION ===== -->
+    <section>
+        <h3 id="records">Records</h3>
+
+        <!-- Ordered list (numbers) -->
+        <ol>
+            <li>Most goals in UEFA Champions League history</li>
+            <li>Most international goals by a male player</li>
+            <li>Most goals in European Championship history</li>
+            <li>Over 1,100 professional career appearances</li>
+        </ol>
+
+        <!-- Stats boxes -->
+        <div class="stats">
+
+            <div class="stat-box">
+                <h4>Career Goals</h4>
+                <p>800+</p>
+            </div>
+
+            <div class="stat-box">
+                <h4>International Goals</h4>
+                <p>120+</p>
+            </div>
+
+            <div class="stat-box">
+                <h4>Champions League Goals</h4>
+                <p>140+</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== AWARDS SECTION ===== -->
+    <section>
+        <h3 id="awards">Awards</h3>
+
+        <!-- Unordered list (bullet points) -->
+        <ul>
+            <li>5 Ballon d'Or awards</li>
+            <li>4 European Golden Shoes</li>
+            <li>5 UEFA Champions League titles</li>
+            <li>UEFA European Championship (2016)</li>
+            <li>UEFA Nations League (2019)</li>
+        </ul>
+
+        <p>
+            He is a role model for millions of football fans.
+        </p>
+    </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p><em>Copyright &copy; Md Arhan</em></p>
+</footer>
+
+</body>
+</html>

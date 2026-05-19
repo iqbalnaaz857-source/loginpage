@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Perfect Flexbox Example</title>
+
+    <style>
+        /* Reset default margin */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main container */
+        .container {
+            display: flex;                /* Makes the container flexible */
+            flex-direction: row;          /* Items arranged in row (default) */
+            justify-content: space-between; /* Horizontal spacing */
+            align-items: center;          /* Vertical alignment */
+            flex-wrap: wrap;              /* Allows items to move to next line */
+            gap: 20px;                    /* Space between items */
+
+            height: 100vh;                /* Full screen height */
+            background-color: #000c0b;
+            padding: 20px;
+        }
+
+        /* Flex items */
+        .box {
+            background-color: #f31c6491;
+            color: white;
+            padding: 30px;
+            font-size: 20px;
+            text-align: center;
+            width: 150px;
+            border-radius: 8px;
+        }
+
+        /* This box will grow more than others */
+        .box2 {
+            flex-grow: 2;  /* Takes extra available space */
+            background-color: #3ce778;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+    </div>
+
+</body>
+</html>

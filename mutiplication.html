@@ -1,0 +1,62 @@
+<Html>
+    <head> 
+    <title>Multiplicaion</title>
+    <script>
+    function multipication()
+    { 
+        var n , s , you;
+        n = parseInt(document.getElementById("youOne").value);
+        s = parseInt(document.getElementById("youTwo").value);
+        yousuf = n * s;
+        document.getElementById("reYou").value = yousuf;
+    }
+    function division()
+    {
+        var n , s , ii;
+        n = parseInt(document.getElementById("iiOne").value);
+        s = parseInt(document.getElementById("iiTwo").value);
+        juraij = n / s;
+        document.getElementById("reIi").value = juraij;
+    }
+
+
+</script>
+
+
+<body>
+
+<div>
+<h1>This section is to multiply two numbers</h1>
+
+ <p>Enter First Number :
+<input type="text" id="youOne"></p>
+
+<p>Enter Second Number :
+<input type="text" id="youTwo"></p>
+
+ <button onclick="multiply()">Multiply</button>
+
+<p>Result of Yousof : 
+<input type="text" id="reYou"></p>
+                
+</div>
+
+<div>
+<h1>This section is to divide two numbers</h1>
+
+
+<p>Enter First Number :
+<input type="text" id="iiOne"></p>
+        
+<p>Enter Second Number :
+<input type="text" id="iiTwo"></p>
+        
+<button onclick="divide()">Divide</button>
+
+<p>Result of Juraij : 
+<input type="text" id="reIi"></p>
+    
+</div>
+
+</body>
+</html>

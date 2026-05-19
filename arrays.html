@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array & String Console Practice</title>
+</head>
+<body>
+
+<h2>Hello</h2>
+
+<script>
+
+// 1️⃣ Array declaration
+let marks = [45, 60, 75, 90];
+console.log("Marks:", marks);
+
+// 2️⃣ Array length
+console.log("Total subjects:", marks.length);
+
+// 3️⃣ Access elements
+console.log("First mark:", marks[0]);
+console.log("Last mark:", marks[marks.length - 1]);
+
+// 4️⃣ Add element at end (push)
+marks.push(100);
+console.log("After push:", marks);
+
+// 5️⃣ Remove last element (pop)
+marks.pop();
+console.log("After pop:", marks);
+
+// 6️⃣ Add at start (unshift)
+marks.unshift(35);
+console.log("After unshift:", marks);
+
+// 7️⃣ Remove from start (shift)
+marks.shift();
+console.log("After shift:", marks);
+
+// 8️⃣ Loop through array
+for (let i = 0; i < marks.length; i++) {
+  console.log("Mark at index", i, "=", marks[i]);
+}
+
+// 9️⃣ Find even numbers
+let nums = [1, 2, 3, 4, 5, 6];
+for (let i = 0; i < nums.length; i++) {
+  if (nums[i] % 2 === 0) {
+    console.log("Even number:", nums[i]);
+  }
+}
+
+// 🔟 Join (array → string)
+let subjects = ["HTML", "CSS", "JS"];
+console.log("Joined:", subjects.join(" - "));
+
+// 1️⃣1️⃣ Includes in array
+console.log("Has JS?", subjects.includes("JS"));
+
+// 1️⃣2️⃣ IndexOf
+console.log("Index of CSS:", subjects.indexOf("CSS"));
+
+// 1️⃣3️⃣ Slice (copy part)
+let newArr = subjects.slice(1, 3);
+console.log("Sliced array:", newArr);
+
+// 1️⃣4️⃣ Reverse
+subjects.reverse();
+console.log("Reversed:", subjects);
+
+// 1️⃣5️⃣ Sort
+let numbers = [5, 1, 10, 3];
+numbers.sort((a, b) => a - b);
+console.log("Sorted:", numbers);
+
+
+/* ============================
+   🔚 END
+============================ */
+
+console.log("✅ Array & String practice completed");
+</script>
+
+</body>
+</html>

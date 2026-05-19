@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Complete CSS Mastery</title>
+
+    <!-- ================= INTERNAL CSS ================= -->
+    <style>
+
+        /* ================= RESET ================= */
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f4f6f9;
+        }
+
+        /* ================= NAVBAR ================= */
+        .navbar{
+            background:#111;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        .navbar h1{
+            letter-spacing:2px;
+        }
+
+        /* ================= SECTION COMMON ================= */
+        .section{
+            padding:40px;
+            margin:20px;
+            background:white;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* ================= BOX MODEL ================= */
+        .box{
+            width:200px;
+            height:100px;
+            background:tomato;
+            margin:20px;
+            padding:20px;
+            border:5px solid black;
+            color:white;
+        }
+
+        /* ================= FLEXBOX ================= */
+        .flex-container{
+            display:flex;
+            justify-content:space-around;
+            align-items:center;
+            background:#eee;
+            padding:20px;
+        }
+
+        .flex-item{
+            background:#3498db;
+            padding:30px;
+            color:white;
+            border-radius:8px;
+        }
+
+        /* ================= GRID ================= */
+        .grid-container{
+            display:grid;
+            grid-template-columns:repeat(3, 1fr);
+            gap:20px;
+        }
+
+        .grid-item{
+            background:#2ecc71;
+            padding:40px;
+            text-align:center;
+            color:white;
+            border-radius:8px;
+        }
+
+        /* ================= POSITION ================= */
+        .position-box{
+            position:relative;
+            background:#ddd;
+            height:150px;
+            margin-top:20px;
+        }
+
+        .absolute-box{
+            position:absolute;
+            top:20px;
+            right:20px;
+            background:red;
+            padding:10px;
+            color:white;
+        }
+
+        /* ================= HOVER & TRANSITION ================= */
+        .btn{
+            background:black;
+            color:white;
+            padding:15px 30px;
+            display:inline-block;
+            margin-top:20px;
+            transition:0.4s;
+            cursor:pointer;
+        }
+
+        .btn:hover{
+            background:gold;
+            color:black;
+            transform:scale(1.1);
+        }
+
+        /* ================= ANIMATION ================= */
+        .animation-box{
+            width:100px;
+            height:100px;
+            background:purple;
+            margin-top:30px;
+            animation:move 3s infinite alternate;
+        }
+
+        @keyframes move{
+            from{ transform:translateX(0); }
+            to{ transform:translateX(300px); }
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media(max-width:768px){
+            .grid-container{
+                grid-template-columns:1fr;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <h1>CSS From Scratch To Advanced</h1>
+    </div>
+
+    <!-- BOX MODEL -->
+    <div class="section">
+        <h2>1. Box Model</h2>
+        <div class="box">Box Model Example</div>
+    </div>
+
+    <!-- FLEXBOX -->
+    <div class="section">
+        <h2>2. Flexbox</h2>
+        <div class="flex-container">
+            <div class="flex-item">Item 1</div>
+            <div class="flex-item">Item 2</div>
+            <div class="flex-item">Item 3</div>
+        </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="section">
+        <h2>3. CSS Grid</h2>
+        <div class="grid-container">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+        </div>
+    </div>
+
+    <!-- POSITION -->
+    <div class="section">
+        <h2>4. Position</h2>
+        <div class="position-box">
+            <div class="absolute-box">Absolute</div>
+        </div>
+    </div>
+
+    <!-- BUTTON -->
+    <div class="section">
+        <h2>5. Hover + Transition</h2>
+        <div class="btn">Hover Me</div>
+    </div>
+
+    <!-- ANIMATION -->
+    <div class="section">
+        <h2>6. Animation</h2>
+        <div class="animation-box"></div>
+    </div>
+
+</body>
+</html>
